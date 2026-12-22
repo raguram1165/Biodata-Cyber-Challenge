@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Bio-Crack Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+
+    <main class="challenge-container">
+
+        <section class="login-card">
+
+            <div class="brand">
+                <div class="terminal-icon">&gt;_</div>
+
+                <h1>CYBER BIO-CRACK</h1>
+
+                <p class="subtitle">
+                    AUTHENTICATION CHALLENGE
+                </p>
+            </div>
+            <div class="timer" id="timer">
+
+                <span class="timer-title">
+                    TIME REMAINING
+                </span>
+
+                <strong id="timerDisplay">
+                    30:00
+                </strong>
+
+            </div>
+
+            <div class="challenge-info">
+                <span>CHALLENGE</span>
+                <strong>BIODATA</strong>
+            </div>
+
+            <div class="instruction">
+                <p>
+                    Analyze the provided biodata and recover
+                    the authentication credentials.
+                </p>
+
+                <p>
+                    <strong>Objective:</strong>
+                    Authenticate successfully.
+                </p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+
+                    <label for="username">
+                        USERNAME
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter username"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="password">
+                        PASSWORD
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter password"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="loginButton"
+                >
+                    AUTHENTICATE
+                </button>
+
+            </form>
+
+            <div class="status-panel">
+
+                <div>
+                    <span>STATUS</span>
+                    <strong id="statusText">
+                        WAITING
+                    </strong>
+                </div>
+
+                <div>
+                    <span>ATTEMPTS</span>
+                    <strong id="attemptCount">
+                        0
+                    </strong>
+                </div>
+
+            </div>
+
+            <div
+                id="message"
+                class="message"
+            ></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

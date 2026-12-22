@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Challenge Completed</title>
+
+    <link
+        rel="stylesheet"
+        href="success.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         BACKGROUND
+    ========================================== -->
+
+    <div class="background-glow"></div>
+
+    <div class="stars"></div>
+
+
+    <!-- =========================================
+         PARTICLE CANVAS
+    ========================================== -->
+
+    <canvas id="particleCanvas"></canvas>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main class="success-container">
+
+
+        <!-- =====================================
+             LOTUS + BUTTERFLY
+        ====================================== -->
+
+        <section class="lotus-section">
+
+
+            <!-- Lotus glow -->
+
+            <div class="lotus-glow"></div>
+
+
+            <!-- =================================
+                 REALISTIC LOTUS VIDEO
+            ================================== -->
+
+            <video
+                id="lotusBloomVideo"
+                class="lotus-bloom-video"
+                muted
+                playsinline
+                preload="auto"
+            >
+
+                <source
+                    src="./lotus_bloom_clean.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+
+            <!-- =================================
+                 BUTTERFLY
+            ================================== -->
+
+            <div
+                class="butterfly-flight"
+                id="butterflyFlight"
+                aria-hidden="true"
+            >
+
+                <img
+                    src="./butterfly-transparent.png"
+                    class="butterfly-image"
+                    alt=""
+                >
+
+            </div>
+
+
+            <!-- =================================
+                 ENERGY RINGS
+            ================================== -->
+
+            <div class="energy-ring ring-one"></div>
+
+            <div class="energy-ring ring-two"></div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             COMPLETION BADGE
+        ====================================== -->
+
+        <div
+            id="completionBadge"
+            class="completion-badge"
+        >
+
+            <span>✓</span>
+
+            CHALLENGE COMPLETED
+
+        </div>
+
+
+
+        <!-- =====================================
+             MESSAGE
+        ====================================== -->
+
+        <section
+            id="messageSection"
+            class="message-section"
+        >
+
+            <h1>
+                CONGRATULATIONS!
+            </h1>
+
+
+            <div class="gold-line"></div>
+
+
+            <p class="main-message">
+                You have successfully completed the challenge.
+            </p>
+
+
+            <p class="thanks-message">
+                Once again, congratulations and thanks for participating!
+            </p>
+
+
+            <div class="signature-line"></div>
+
+
+            <p class="by-text">
+                by:
+            </p>
+
+
+            <h2>
+                Ms. R. Senthamarai
+            </h2>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="success.js"></script>
+
+</body>
+
+</html>
